@@ -41,8 +41,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "HMSSDK",
-            url: "https://github.com/100mslive/100ms-ios-sdk/releases/download/1.17.1/HMSSDK.xcframework.zip",
-            checksum: "3f24797f5e49e53d4cbe807e4a59ebcbaf2676a701e99f0cc11ca67e2c4edfae"
+            url: "https://github.com/100mslive/100ms-ios-sdk/releases/download/1.17.6/HMSSDK.xcframework.zip",
+            checksum: "fe8b8035508f50530ad454a1143ab1e65e79a1b046e5625fc2c227026dd9f26c"
         ),
         .binaryTarget(
             name: "HMSAnalyticsSDK",
@@ -61,8 +61,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "HMSBroadcastExtensionSDK",
-            url: "https://github.com/100mslive/100ms-ios-broadcast-sdk/releases/download/1.0.1/HMSBroadcastExtensionSDK.xcframework.zip",
-            checksum: "0f50f8e8b3ba24ea7a7271480e04b653c57970c7126d9704f646180f5856d937"
+            url: "https://github.com/100mslive/100ms-ios-broadcast-sdk/releases/download/1.0.2/HMSBroadcastExtensionSDK.xcframework.zip",
+            checksum: "1a4c42ca3fc74c0f1ec1431cc3c9f98347237807fb9f7a3b0813c7a8bda7f856"
         ),
     ]
 )
